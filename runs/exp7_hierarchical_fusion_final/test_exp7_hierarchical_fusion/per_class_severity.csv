@@ -1,0 +1,4 @@
+class_id,class_name,support,recall,precision,f1_score
+0,Sağlıklı,1171,0.9923,0.9898,0.991
+1,Genel/Orta,1704,0.8574,0.7621,0.807
+2,Ciddi/Ağır,2405,0.8129,0.8931,0.8511

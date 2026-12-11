@@ -1,0 +1,11 @@
+,apple,cherry,corn,grape,citrus,peach,pepper,potato,strawberry,tomato
+apple,364,0,0,0,0,1,1,2,0,0
+cherry,0,153,0,0,0,0,0,0,0,0
+corn,0,0,524,0,0,0,0,0,0,0
+grape,0,0,0,473,0,0,0,0,0,0
+citrus,0,0,1,0,690,0,2,0,0,0
+peach,0,0,0,0,2,316,3,0,0,1
+pepper,0,1,0,0,0,0,288,0,0,0
+potato,0,0,0,0,0,0,1,467,0,3
+strawberry,0,0,0,0,0,0,0,0,173,0
+tomato,0,0,1,0,0,1,1,2,0,2065

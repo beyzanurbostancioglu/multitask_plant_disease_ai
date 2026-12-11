@@ -1,0 +1,51 @@
+{
+  "dataset_note": "AI Challenger 2018 veri setinde piksel düzeyinde ground-truth maske bulunmamaktadýr.",
+  "full_test_lesion_ratio_stats": {
+    "n_samples": 5280,
+    "spearman_r": 0.376,
+    "spearman_p_value": 6.565629960507927e-177,
+    "kruskal_wallis_stat": 778.5,
+    "kruskal_p_value": 0.0,
+    "roc_auc_healthy_vs_diseased": 0.6682,
+    "by_severity_class": {
+      "Saglikli (0)": {
+        "count": 1171,
+        "mean_pct": 14.32,
+        "median_pct": 6.0,
+        "iqr_25_75": [
+          1.77,
+          19.09
+        ]
+      },
+      "Genel/Orta (1)": {
+        "count": 1704,
+        "mean_pct": 13.95,
+        "median_pct": 10.67,
+        "iqr_25_75": [
+          3.89,
+          20.12
+        ]
+      },
+      "Ciddi/Agir (2)": {
+        "count": 2405,
+        "mean_pct": 31.58,
+        "median_pct": 23.95,
+        "iqr_25_75": [
+          10.59,
+          45.12
+        ]
+      }
+    }
+  },
+  "pixel_level_consistency_150_samples": {
+    "overall_mean_dice": 0.4587,
+    "overall_mean_iou": 0.3822,
+    "diseased_only_mean_dice": 0.6581,
+    "diseased_only_mean_iou": 0.5433,
+    "healthy_specificity_dice": 0.06,
+    "general_class_dice": 0.6737,
+    "general_class_iou": 0.563,
+    "serious_class_dice": 0.6424,
+    "serious_class_iou": 0.5236
+  }
+}

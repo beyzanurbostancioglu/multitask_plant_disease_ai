@@ -1,0 +1,29 @@
+class_id,class_name,support,recall,precision,f1_score
+0,Sağlıklı,1170,0.9923,0.9881,0.9902
+1,Elma - Uyuz (kabuk),62,0.9194,0.9344,0.9268
+2,Elma - Gri leke (frogeye),73,0.9863,0.973,0.9796
+3,Elma - Sedir pası,31,0.9677,0.8824,0.9231
+4,Kiraz - Külleme,54,0.9815,0.9464,0.9636
+5,Mısır - Gri yaprak lekesi,62,0.9194,0.8507,0.8837
+6,Mısır - Pas,144,1.0,1.0,1.0
+7,Mısır - Yaprak yanıklığı,117,0.9145,0.9554,0.9345
+8,Mısır - Mozaik virüsü,139,0.9856,1.0,0.9928
+9,Üzüm - Kara çürüklük,144,0.9931,0.9862,0.9896
+10,Üzüm - Halka leke,160,0.9875,0.9937,0.9906
+11,Üzüm - Kahverengi leke,119,1.0,1.0,1.0
+12,Narenciye - Sarı ejder (HLB),629,0.9984,1.0,0.9992
+13,Şeftali - Uyuz (kabuk),278,0.9748,0.9927,0.9837
+14,Biber - Uyuz (kabuk),113,0.9912,0.9739,0.9825
+15,Patates - Erken yanıklık,122,0.9754,0.9754,0.9754
+16,Patates - Geç yanıklık,119,0.9748,0.9508,0.9627
+17,Çilek - Yaprak yanıklığı (scorch),132,0.9924,0.9776,0.985
+18,Domates - Külleme,220,1.0,1.0,1.0
+19,Domates - Uyuz (kabuk),69,0.4783,0.4286,0.4521
+20,Domates - Erken yanıklık,119,0.8403,0.9091,0.8734
+21,Domates - Geç yanıklık,227,0.9515,0.9191,0.9351
+22,Domates - Yaprak küfü,114,0.9825,0.9825,0.9825
+23,Domates - Hedef leke,81,0.4691,0.5507,0.5067
+24,Domates - Septoria yaprak lekesi,210,0.9571,0.971,0.964
+25,Domates - Kırmızı örümcek zararı,139,0.9568,0.95,0.9534
+26,Domates - Sarı yaprak kıvırcıklık virüsü,643,0.9907,0.9922,0.9914
+27,Domates - Mozaik virüsü,45,0.9556,0.9773,0.9663

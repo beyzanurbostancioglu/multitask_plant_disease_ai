@@ -1,0 +1,105 @@
+{
+  "fusion_ablation": [
+    {
+      "Varyant": "0_Base_Deep_Model (exp1)",
+      "acc_severity": 0.8653409090909091,
+      "macro_f1_severity": 0.8809569379222749,
+      "balanced_acc_severity": 0.8838586347796605,
+      "pdsa": 0.8515173410404624
+    },
+    {
+      "Varyant": "1_Only_Severity_Probs (Kalibrasyon)",
+      "acc_severity": 0.865719696969697,
+      "macro_f1_severity": 0.8817977653428302,
+      "balanced_acc_severity": 0.8857893574850312,
+      "pdsa": 0.851878612716763
+    },
+    {
+      "Varyant": "2_Deep + Plant_Disease_Context",
+      "acc_severity": 0.8632575757575758,
+      "macro_f1_severity": 0.8798026286201962,
+      "balanced_acc_severity": 0.8844187026067806,
+      "pdsa": 0.8500722543352601
+    },
+    {
+      "Varyant": "3_Deep + GrabCut_HSV_Ratio",
+      "acc_severity": 0.8681818181818182,
+      "macro_f1_severity": 0.8839033911035378,
+      "balanced_acc_severity": 0.8878192313458909,
+      "pdsa": 0.854407514450867
+    },
+    {
+      "Varyant": "4_Full_Hierarchical_Hybrid (exp7)",
+      "acc_severity": 0.8670454545454546,
+      "macro_f1_severity": 0.8830381077549184,
+      "balanced_acc_severity": 0.8875328134673705,
+      "pdsa": 0.8533236994219653
+    }
+  ],
+  "multi_seed_10x5fold_val": {
+    "n_seeds": 10,
+    "macro_f1_mean": 88.77,
+    "macro_f1_std": 0.086,
+    "balanced_acc_mean": 89.153,
+    "balanced_acc_std": 0.086,
+    "pdsa_mean": 85.295,
+    "pdsa_std": 0.078
+  },
+  "test_mcnemar": {
+    "b_base_only": 78,
+    "c_hybrid_only": 87,
+    "chi2_stat": 0.3879,
+    "p_value": 0.533417
+  },
+  "test_bootstrap_95ci": {
+    "acc_diff_mean": 0.171,
+    "acc_diff_ci95": [
+      -0.303,
+      0.644
+    ],
+    "bal_acc_diff_mean": 0.367,
+    "bal_acc_diff_ci95": [
+      -0.047,
+      0.782
+    ]
+  },
+  "architecture_comparison": {
+    "single_task_3models_params": 12180207,
+    "hybrid_1backbone_params": 4060297,
+    "param_reduction_pct": 66.66,
+    "cm_severity_base_test": [
+      [
+        1161,
+        8,
+        2
+      ],
+      [
+        11,
+        1421,
+        272
+      ],
+      [
+        1,
+        417,
+        1987
+      ]
+    ],
+    "cm_severity_hybrid_test": [
+      [
+        1162,
+        7,
+        2
+      ],
+      [
+        11,
+        1461,
+        232
+      ],
+      [
+        1,
+        449,
+        1955
+      ]
+    ]
+  }
+}

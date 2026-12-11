@@ -1,0 +1,34 @@
+                                          precision    recall  f1-score   support
+
+                                Saðlýklý       0.99      0.99      0.99      1171
+                     Elma - Uyuz (kabuk)       0.92      0.95      0.94        62
+               Elma - Gri leke (frogeye)       0.96      1.00      0.98        73
+                       Elma - Sedir pasý       1.00      1.00      1.00        31
+                         Kiraz - Külleme       1.00      1.00      1.00        52
+               Mýsýr - Gri yaprak lekesi       0.98      0.90      0.94        60
+                             Mýsýr - Pas       0.99      1.00      1.00       144
+                Mýsýr - Yaprak yanýklýðý       0.95      0.98      0.97       117
+                   Mýsýr - Mozaik virüsü       1.00      1.00      1.00       139
+                    Üzüm - Kara çürüklük       0.99      0.99      0.99       144
+                       Üzüm - Halka leke       0.99      0.99      0.99       161
+                  Üzüm - Kahverengi leke       1.00      1.00      1.00       118
+            Narenciye - Sarý ejder (HLB)       1.00      1.00      1.00       631
+                  Þeftali - Uyuz (kabuk)       1.00      0.98      0.99       279
+                    Biber - Uyuz (kabuk)       0.97      0.99      0.98       114
+                Patates - Erken yanýklýk       1.00      1.00      1.00       123
+                  Patates - Geç yanýklýk       1.00      0.94      0.97       120
+       Çilek - Yaprak yanýklýðý (scorch)       0.99      1.00      1.00       133
+                       Domates - Külleme       1.00      1.00      1.00       220
+                  Domates - Uyuz (kabuk)       0.48      0.54      0.51        68
+                Domates - Erken yanýklýk       0.97      0.92      0.94       119
+                  Domates - Geç yanýklýk       0.95      1.00      0.97       228
+                   Domates - Yaprak küfü       0.94      0.99      0.97       112
+                    Domates - Hedef leke       0.59      0.55      0.57        80
+        Domates - Septoria yaprak lekesi       1.00      0.99      0.99       210
+        Domates - Kýrmýzý örümcek zararý       0.99      0.93      0.96       139
+Domates - Sarý yaprak kývýrcýklýk virüsü       1.00      1.00      1.00       644
+                 Domates - Mozaik virüsü       0.98      0.98      0.98        44
+
+                                accuracy                           0.98      5536
+                               macro avg       0.95      0.95      0.95      5536
+                            weighted avg       0.98      0.98      0.98      5536

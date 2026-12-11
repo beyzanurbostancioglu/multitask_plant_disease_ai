@@ -1,0 +1,29 @@
+,Sağlıklı,Elma - Uyuz (kabuk),Elma - Gri leke (frogeye),Elma - Sedir pası,Kiraz - Külleme,Mısır - Gri yaprak lekesi,Mısır - Pas,Mısır - Yaprak yanıklığı,Mısır - Mozaik virüsü,Üzüm - Kara çürüklük,Üzüm - Halka leke,Üzüm - Kahverengi leke,Narenciye - Sarı ejder (HLB),Şeftali - Uyuz (kabuk),Biber - Uyuz (kabuk),Patates - Erken yanıklık,Patates - Geç yanıklık,Çilek - Yaprak yanıklığı (scorch),Domates - Külleme,Domates - Uyuz (kabuk),Domates - Erken yanıklık,Domates - Geç yanıklık,Domates - Yaprak küfü,Domates - Hedef leke,Domates - Septoria yaprak lekesi,Domates - Kırmızı örümcek zararı,Domates - Sarı yaprak kıvırcıklık virüsü,Domates - Mozaik virüsü
+Sağlıklı,1159,5,3,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+Elma - Uyuz (kabuk),2,59,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Elma - Gri leke (frogeye),0,0,73,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Elma - Sedir pası,0,0,0,31,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Kiraz - Külleme,0,0,0,0,52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Mısır - Gri yaprak lekesi,0,0,0,0,0,54,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Mısır - Pas,0,0,0,0,0,0,144,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Mısır - Yaprak yanıklığı,0,0,0,0,0,1,1,115,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Mısır - Mozaik virüsü,0,0,0,0,0,0,0,0,139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Üzüm - Kara çürüklük,0,0,0,0,0,0,0,0,0,142,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Üzüm - Halka leke,0,0,0,0,0,0,0,0,0,1,160,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Üzüm - Kahverengi leke,0,0,0,0,0,0,0,0,0,0,0,118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Narenciye - Sarı ejder (HLB),1,0,0,0,0,0,0,0,0,0,0,0,629,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Şeftali - Uyuz (kabuk),3,0,0,0,0,0,0,0,0,0,0,0,0,274,0,0,0,0,0,1,0,0,1,0,0,0,0,0
+Biber - Uyuz (kabuk),0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,0,0,0,0,1,0,0,0,0,0,0,0,0
+Patates - Erken yanıklık,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0
+Patates - Geç yanıklık,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,0,0,0,0,5,0,0,0,0,0,0
+Çilek - Yaprak yanıklığı (scorch),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,133,0,0,0,0,0,0,0,0,0,0
+Domates - Külleme,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,220,0,0,0,0,0,0,0,0,0
+Domates - Uyuz (kabuk),0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,37,1,0,0,29,0,0,0,0
+Domates - Erken yanıklık,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,109,6,0,1,0,0,1,0
+Domates - Geç yanıklık,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,227,0,0,0,0,0,0
+Domates - Yaprak küfü,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,0,0,1,0,0
+Domates - Hedef leke,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,1,0,0,44,1,0,0,0
+Domates - Septoria yaprak lekesi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,208,0,0,0
+Domates - Kırmızı örümcek zararı,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,129,1,1
+Domates - Sarı yaprak kıvırcıklık virüsü,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,642,0
+Domates - Mozaik virüsü,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,43

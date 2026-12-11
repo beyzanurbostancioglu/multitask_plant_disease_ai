@@ -1,0 +1,14 @@
+{
+  "split": "val",
+  "n_samples": 5535,
+  "acc_plant": 0.9924119241192412,
+  "acc_disease": 0.9662149954832882,
+  "acc_severity": 0.8709738537324744,
+  "pdsa": 0.8493224932249323,
+  "macro_f1_plant": 0.9895139086601876,
+  "macro_f1_disease": 0.9317013838989923,
+  "macro_f1_severity": 0.8852865478776519,
+  "balanced_acc_plant": 0.9907003157578236,
+  "balanced_acc_disease": 0.9334348705551324,
+  "balanced_acc_severity": 0.8875444730072517
+}

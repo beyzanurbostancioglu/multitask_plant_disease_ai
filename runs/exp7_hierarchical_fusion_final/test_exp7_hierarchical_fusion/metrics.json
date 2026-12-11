@@ -1,0 +1,14 @@
+{
+  "split": "test_hierarchical_fusion",
+  "n_samples": 5536,
+  "acc_plant": 0.9958453757225434,
+  "acc_disease": 0.975614161849711,
+  "acc_severity": 0.8670454545454546,
+  "pdsa": 0.8533236994219653,
+  "macro_f1_plant": 0.9947211697270593,
+  "macro_f1_disease": 0.9501973918692928,
+  "macro_f1_severity": 0.8830381077549184,
+  "balanced_acc_plant": 0.9951799654529155,
+  "balanced_acc_disease": 0.9501944843655713,
+  "balanced_acc_severity": 0.8875328134673705
+}
