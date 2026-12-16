@@ -1,4 +1,3 @@
-"""Detaylı değerlendirme: Accuracy, Balanced Accuracy, Macro-F1, Sınıf Bazlı Recall ve Confusion Matrix."""
 import argparse, json
 from pathlib import Path
 
@@ -84,15 +83,20 @@ def main():
     P = [torch.cat(p).numpy() for p in P]
     Y = torch.cat(Y).numpy()
     hs = Y[:, 2] >= 0
-    ok = (P[0] == Y[:, 0]) & (P[1] == Y[:, 1]) & np.where(hs, P[2] == Y[:, 2], True)
+
+    ok_strict = (P[0][hs] == Y[hs, 0]) & (P[1][hs] == Y[hs, 1]) & (P[2][hs] == Y[hs, 2])
+    ok_legacy_imputed = (P[0] == Y[:, 0]) & (P[1] == Y[:, 1]) & np.where(hs, P[2] == Y[:, 2], True)
 
     res = dict(
         split=a.split,
         n_samples=int(len(Y)),
+        n_severity_labeled=int(hs.sum()),
+        n_severity_unlabeled=int((~hs).sum()),
         acc_plant=float((P[0] == Y[:, 0]).mean()),
         acc_disease=float((P[1] == Y[:, 1]).mean()),
         acc_severity=float((P[2][hs] == Y[hs, 2]).mean()),
-        pdsa=float(ok.mean()),
+        pdsa=float(ok_strict.mean()),
+        pdsa_legacy_imputed=float(ok_legacy_imputed.mean()),
         macro_f1_plant=float(f1_score(Y[:, 0], P[0], average="macro")),
         macro_f1_disease=float(f1_score(Y[:, 1], P[1], average="macro")),
         macro_f1_severity=float(f1_score(Y[hs, 2], P[2][hs], average="macro")),
@@ -110,7 +114,6 @@ def main():
     dis_names = [disease_name_tr(k) for k in DISEASE_KEYS]
     plant_names = [p for p in PLANTS]
 
-    # Sınıf bazında Recall & F1 tabloları
     save_per_class_recall(Y[:, 1], P[1], dis_names, out / "per_class_disease.csv")
     save_per_class_recall(Y[hs, 2], P[2][hs], sev_names, out / "per_class_severity.csv")
 

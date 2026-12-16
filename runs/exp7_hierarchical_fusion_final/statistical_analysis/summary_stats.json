@@ -2,56 +2,111 @@
   "fusion_ablation": [
     {
       "Varyant": "0_Base_Deep_Model (exp1)",
+      "n_total": 5536,
+      "n_sev_labeled": 5280,
+      "n_sev_unlabeled": 256,
       "acc_severity": 0.8653409090909091,
       "macro_f1_severity": 0.8809569379222749,
       "balanced_acc_severity": 0.8838586347796605,
-      "pdsa": 0.8515173410404624
+      "pdsa_strict": 0.8445075757575757,
+      "pdsa_legacy_imputed": 0.8515173410404624
     },
     {
       "Varyant": "1_Only_Severity_Probs (Kalibrasyon)",
+      "n_total": 5536,
+      "n_sev_labeled": 5280,
+      "n_sev_unlabeled": 256,
       "acc_severity": 0.865719696969697,
       "macro_f1_severity": 0.8817977653428302,
       "balanced_acc_severity": 0.8857893574850312,
-      "pdsa": 0.851878612716763
+      "pdsa_strict": 0.8448863636363636,
+      "pdsa_legacy_imputed": 0.851878612716763
     },
     {
       "Varyant": "2_Deep + Plant_Disease_Context",
+      "n_total": 5536,
+      "n_sev_labeled": 5280,
+      "n_sev_unlabeled": 256,
       "acc_severity": 0.8632575757575758,
       "macro_f1_severity": 0.8798026286201962,
       "balanced_acc_severity": 0.8844187026067806,
-      "pdsa": 0.8500722543352601
+      "pdsa_strict": 0.8429924242424243,
+      "pdsa_legacy_imputed": 0.8500722543352601
     },
     {
       "Varyant": "3_Deep + GrabCut_HSV_Ratio",
+      "n_total": 5536,
+      "n_sev_labeled": 5280,
+      "n_sev_unlabeled": 256,
       "acc_severity": 0.8681818181818182,
       "macro_f1_severity": 0.8839033911035378,
       "balanced_acc_severity": 0.8878192313458909,
-      "pdsa": 0.854407514450867
+      "pdsa_strict": 0.8475378787878788,
+      "pdsa_legacy_imputed": 0.854407514450867
     },
     {
       "Varyant": "4_Full_Hierarchical_Hybrid (exp7)",
+      "n_total": 5536,
+      "n_sev_labeled": 5280,
+      "n_sev_unlabeled": 256,
       "acc_severity": 0.8670454545454546,
       "macro_f1_severity": 0.8830381077549184,
       "balanced_acc_severity": 0.8875328134673705,
-      "pdsa": 0.8533236994219653
+      "pdsa_strict": 0.8464015151515152,
+      "pdsa_legacy_imputed": 0.8533236994219653
     }
   ],
   "multi_seed_10x5fold_val": {
-    "n_seeds": 10,
-    "macro_f1_mean": 88.77,
-    "macro_f1_std": 0.086,
-    "balanced_acc_mean": 89.153,
-    "balanced_acc_std": 0.086,
-    "pdsa_mean": 85.295,
-    "pdsa_std": 0.078
+    "1_Only_Severity_Probs (Kalibrasyon)": {
+      "n_seeds": 10,
+      "macro_f1_mean": 88.452,
+      "macro_f1_std": 0.053,
+      "balanced_acc_mean": 88.839,
+      "balanced_acc_std": 0.051,
+      "pdsa_strict_mean": 84.189,
+      "pdsa_strict_std": 0.053
+    },
+    "2_Deep + Plant_Disease_Context": {
+      "n_seeds": 10,
+      "macro_f1_mean": 88.398,
+      "macro_f1_std": 0.054,
+      "balanced_acc_mean": 88.794,
+      "balanced_acc_std": 0.059,
+      "pdsa_strict_mean": 84.229,
+      "pdsa_strict_std": 0.051
+    },
+    "3_Deep + GrabCut_HSV_Ratio": {
+      "n_seeds": 10,
+      "macro_f1_mean": 88.565,
+      "macro_f1_std": 0.065,
+      "balanced_acc_mean": 88.971,
+      "balanced_acc_std": 0.067,
+      "pdsa_strict_mean": 84.326,
+      "pdsa_strict_std": 0.072
+    },
+    "4_Full_Hierarchical_Hybrid (exp7)": {
+      "n_seeds": 10,
+      "macro_f1_mean": 88.77,
+      "macro_f1_std": 0.086,
+      "balanced_acc_mean": 89.153,
+      "balanced_acc_std": 0.086,
+      "pdsa_strict_mean": 84.636,
+      "pdsa_strict_std": 0.081
+    }
   },
-  "test_mcnemar": {
+  "test_mcnemar_full_hybrid": {
     "b_base_only": 78,
     "c_hybrid_only": 87,
     "chi2_stat": 0.3879,
     "p_value": 0.533417
   },
-  "test_bootstrap_95ci": {
+  "test_mcnemar_phys_only": {
+    "b_base_only": 59,
+    "c_hybrid_only": 74,
+    "chi2_stat": 1.4737,
+    "p_value": 0.224765
+  },
+  "test_bootstrap_95ci_full_hybrid": {
     "acc_diff_mean": 0.171,
     "acc_diff_ci95": [
       -0.303,
@@ -61,6 +116,18 @@
     "bal_acc_diff_ci95": [
       -0.047,
       0.782
+    ]
+  },
+  "test_bootstrap_95ci_phys_only": {
+    "acc_diff_mean": 0.284,
+    "acc_diff_ci95": [
+      -0.152,
+      0.72
+    ],
+    "bal_acc_diff_mean": 0.396,
+    "bal_acc_diff_ci95": [
+      0.032,
+      0.768
     ]
   },
   "architecture_comparison": {
